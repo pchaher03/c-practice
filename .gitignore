@@ -53,3 +53,6 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# ignore .vscode folder because of security
+.vscode/
